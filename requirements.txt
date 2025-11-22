@@ -1,0 +1,14 @@
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+numpy>=1.24.0
+
+# Configuration
+pyyaml>=6.0
+
+# CLI Progress Display
+tqdm>=4.65.0
+
+# Development Dependencies (optional)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0

@@ -1,0 +1,36 @@
+# Default configuration for audio preprocessing
+
+preprocessing:
+  # Target sample rate in Hz (ASR standard is 16000)
+  target_sample_rate: 16000
+
+  # Target number of channels (1=mono, 2=stereo)
+  target_channels: 1
+
+  # Normalization method: 'peak' or 'rms'
+  normalization_method: "peak"
+
+  # Chunk size for large file processing (in MB)
+  # Files larger than this will be processed in chunks
+  chunk_size_mb: 500
+
+output:
+  # Output audio format
+  audio_format: "wav"
+
+  # Audio subtype for WAV files
+  # Options: 'PCM_16', 'PCM_24', 'PCM_32', 'FLOAT'
+  audio_subtype: "PCM_16"
+
+  # Pretty print JSON files
+  json_indent: 2
+
+logging:
+  # Logging level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: "INFO"
+
+  # Log message format
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+  # Date format
+  date_format: "%Y-%m-%d %H:%M:%S"
